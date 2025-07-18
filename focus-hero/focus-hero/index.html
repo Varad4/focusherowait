@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Hero – Gamify Your Productivity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">Focus Hero</h1>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#screens">Screenshots</a>
+      <a href="#waitlist">Join Waitlist</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Gamify Your Productivity Journey</h2>
+    <p>Stay strong. Stay focused. Level-up your tasks like a retro RPG!</p>
+    <a href="#waitlist" class="cta-btn">Join Waitlist</a>
+  </section>
+
+  <section id="features" class="features">
+    <h2>Features</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <h3>Epic Quests</h3>
+        <p>Turn your to-do list into quests and earn XP for every task completed.</p>
+      </div>
+      <div class="feature">
+        <h3>Boss Battles</h3>
+        <p>Face off against looming deadlines represented as pixel-art bosses.</p>
+      </div>
+      <div class="feature">
+        <h3>Power-Ups</h3>
+        <p>Unlock productivity power-ups and streak bonuses to keep momentum.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens" class="screens">
+    <h2>App Sneak Peek</h2>
+    <p>Screenshots coming soon…</p>
+  </section>
+
+  <section id="waitlist" class="waitlist">
+    <h2>Get Early Access</h2>
+    <p class="counter"><span id="signup-count">247</span> heroes already in line!</p>
+
+    <!-- Netlify form start -->
+    <form name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/success" class="waitlist-form">
+      <input type="hidden" name="form-name" value="waitlist" />
+      <p class="hidden">
+        <label>Don’t fill this out: <input name="bot-field" /></label>
+      </p>
+      <input type="email" name="email" placeholder="Enter your email address" required />
+      <button type="submit" class="cta-btn">Join Waitlist</button>
+    </form>
+    <!-- Netlify form end -->
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2025 Focus Hero. All rights reserved.</p>
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>
