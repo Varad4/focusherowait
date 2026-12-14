@@ -4,7 +4,7 @@ Waitlist landing page for **Focus Hero** ("Gamify Your Productivity Journey"), a
 
 ## Overview
 
-- Static HTML, CSS, and vanilla JavaScript site located under `focus-hero/focus-hero/`.
+- Static HTML, CSS, and vanilla JavaScript site (`index.html`, `style.css`, `app.js`, `success.html`).
 - Includes feature highlights, sneak-peek section, signup counter, and a waitlist email form configured for Netlify Forms (`netlify.toml` redirect `/success` -> `/success.html`).
 
 ## License
